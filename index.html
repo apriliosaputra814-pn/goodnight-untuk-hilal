@@ -1,15 +1,81 @@
-<!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#11172e"><title>Good Night, Hilal ♡</title>
-<style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:28px 20px;display:grid;place-items:center;color:#f8edf1;background:radial-gradient(circle at 20% 15%,#fff8 0 1px,transparent 2px),radial-gradient(circle at 78% 27%,#fff9 0 1px,transparent 2px),linear-gradient(155deg,#10172f,#282746 58%,#50394f);font-family:Georgia,serif}.wrap{width:min(100%,520px);text-align:center}.moon{font-size:64px;filter:drop-shadow(0 0 24px #f7d9c8aa)}.kicker,.footer{font:600 11px Arial,sans-serif;letter-spacing:.2em;color:#d7bdca;text-transform:uppercase}h1{font-size:clamp(38px,10vw,56px);font-weight:normal;font-style:italic;margin:12px 0}.intro{font:14px/1.7 Arial,sans-serif;color:#d9cbd4;max-width:330px;margin:0 auto 28px}button{border:1px solid #d9b8c7;background:#f4dce6;color:#493546;border-radius:999px;padding:15px 24px;font:600 13px Arial,sans-serif;cursor:pointer}.card{display:none;margin:28px auto 0;text-align:left;background:#fff9f4;color:#594752;border:1px solid #e7d5dc;border-radius:20px;padding:28px 24px;box-shadow:0 18px 55px #070a1b66;animation:appear .65s ease}.card.show{display:block}.card h2{text-align:center;font-weight:normal;font-style:italic;font-size:29px;margin:0 0 22px}.card p{font-size:16px;line-height:1.85;margin:0 0 15px}.sign{text-align:right;color:#8b6c7c;font-style:italic;margin-top:24px!important}.footer{margin-top:28px;font-size:10px}@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
-</style></head><body><main class="wrap"><div class="moon">☾</div><div class="kicker">a little message before you sleep</div><h1>Good Night, Hilal ♡</h1><p class="intro">Sebelum hari ini berakhir, ada sedikit pesan dari seseorang yang jauh di sana.</p><button id="open">Open your good night message ♡</button>
-<section class="card" id="card"><h2>Good Night, Hilal ♡</h2>
-<p>Hai, Hilal.</p>
-<p>Sebelum kamu tidur, aku cuma mau mengingatkan kalau hari ini kamu sudah melakukan yang terbaik. Jadi, jangan lupa istirahat dan jangan terlalu banyak memikirkan hal-hal yang bikin kamu capek, ya.</p>
-<p>Meskipun malam ini kita nggak bisa saling bertemu, semoga kamu tetap bisa merasakan kalau ada seseorang yang diam-diam berharap harimu selalu baik-baik saja.</p>
-<p>Kalau hari ini terasa berat, semoga besok datang dengan lebih banyak alasan untuk tersenyum.</p>
-<p><em>And if I could wish for one thing tonight, it would be to see you happy, even from a distance.</em></p>
-<p>Selamat tidur, perempuan baik. Semoga mimpi indah dan bangun dengan perasaan yang lebih bahagia.</p>
-<p><strong>Good night, Hilal. Don't forget that you're special. ♡</strong></p><p class="sign">— Mas Lio</p></section>
-<div class="footer">SENDING YOU A LITTLE WARMTH FROM AFAR ♡</div></main>
-<script>document.getElementById('open').addEventListener('click',()=>{const c=document.getElementById('card');c.classList.add('show');document.getElementById('open').textContent='A little message for you ♡';c.scrollIntoView({behavior:'smooth',block:'nearest'});});</script></body></html>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Good Night, Hilal ♡</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; padding: 28px 18px;
+      display: flex; align-items: center; justify-content: center;
+      color: #f7f2ff; font-family: Georgia, 'Times New Roman', serif;
+      background: radial-gradient(circle at 50% 10%, #26345f 0, #111a38 42%, #080d20 100%);
+    }
+    .wrap { width: min(100%, 520px); text-align: center; }
+    .moon { font-size: 42px; margin-bottom: 8px; }
+    .stars { color: #d6c9ff; letter-spacing: 12px; opacity: .8; font-size: 13px; }
+    h1 { font-size: clamp(30px, 8vw, 42px); font-weight: normal; margin: 14px 0 8px; }
+    .sub { color: #c4c8e3; font: 13px Arial, sans-serif; letter-spacing: 2px; text-transform: uppercase; }
+    .card {
+      margin-top: 28px; padding: 28px 24px; border-radius: 22px;
+      background: rgba(255,255,255,.075); border: 1px solid rgba(226,220,255,.2);
+      box-shadow: 0 18px 55px rgba(0,0,0,.25); text-align: left;
+    }
+    .card p { font-size: 16px; line-height: 1.85; color: #eeeafa; margin: 0 0 15px; }
+    .card .hello { font-size: 22px; color: #fff; }
+    .sign { text-align: right; margin-top: 22px !important; color: #d8caff !important; }
+    .music {
+      margin-top: 22px; padding: 18px; border-radius: 18px;
+      background: rgba(255,255,255,.07); border: 1px solid rgba(226,220,255,.16);
+    }
+    .music-title { font: 13px Arial, sans-serif; color: #d8d5f1; letter-spacing: 1px; margin-bottom: 12px; }
+    button {
+      border: 0; border-radius: 999px; padding: 12px 22px; cursor: pointer;
+      color: #17152a; background: #e8dcff; font: bold 14px Arial, sans-serif;
+    }
+    .hint { color: #aeb5d4; font: 11px Arial, sans-serif; margin-top: 10px; }
+    footer { margin-top: 20px; color: #aeb5d4; font: 12px Arial, sans-serif; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="moon">☾</div>
+    <div class="stars">✦ ✧ ✦</div>
+    <h1>Good Night, Hilal ♡</h1>
+    <div class="sub">a little message before you sleep</div>
+
+    <section class="card">
+      <p class="hello">Hai, Hilal. ♡</p>
+      <p>Sebelum kamu tidur, aku cuma mau mengingatkan kalau hari ini kamu sudah melakukan yang terbaik. Jadi, jangan lupa istirahat dan jangan terlalu banyak memikirkan hal-hal yang bikin kamu capek, ya.</p>
+      <p>Meskipun malam ini kita nggak bisa saling bertemu, semoga kamu tetap bisa merasakan kalau ada seseorang yang diam-diam berharap harimu selalu baik-baik saja.</p>
+      <p>Kalau hari ini terasa berat, semoga besok datang dengan lebih banyak alasan untuk tersenyum.</p>
+      <p><i>And if I could wish for one thing tonight, it would be to see you happy, even from a distance.</i></p>
+      <p>Selamat tidur, perempuan baik. Semoga mimpi indah dan bangun dengan perasaan yang lebih bahagia.</p>
+      <p>Good night, Hilal. Don't forget that you're special. ♡</p>
+      <p class="sign">— Mas Lio</p>
+    </section>
+
+    <section class="music">
+      <div class="music-title">A SONG FOR YOUR NIGHT ♡</div>
+      <button id="toggle">▶ Putar lagu</button>
+      <audio id="song" preload="none" src="sempurna.mp3"></audio>
+      <div class="hint">Tekan tombol untuk memutar musik.</div>
+    </section>
+    <footer>Sleep well & have the sweetest dreams ✦</footer>
+  </main>
+  <script>
+    const song = document.getElementById('song');
+    const button = document.getElementById('toggle');
+    button.addEventListener('click', async () => {
+      if (song.paused) {
+        try { await song.play(); button.textContent = 'Ⅱ Jeda lagu'; }
+        catch (e) { button.textContent = '▶ Coba putar lagi'; }
+      } else {
+        song.pause(); button.textContent = '▶ Lanjutkan lagu';
+      }
+    });
+    song.addEventListener('ended', () => button.textContent = '▶ Putar lagi');
+  </script>
+</body>
+</html>
